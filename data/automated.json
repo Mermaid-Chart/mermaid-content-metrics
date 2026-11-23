@@ -1,10 +1,26 @@
 {
   "brevo": {
     "email_campaigns": 125,
-    "subscriber_count": 7011953,
+    "subscriber_count": 7039273,
     "avg_open_rate": null,
     "avg_click_rate": null,
     "recent_campaigns": [
+      {
+        "id": 474,
+        "name": "Mermaid Flow Launch",
+        "subject": "Mermaid Flow is live on Product Hunt \ud83d\ude4c\ud83c\udffc",
+        "sent_date": "2026-11-18",
+        "sent": 0,
+        "delivered": 0,
+        "unique_opens": 0,
+        "unique_clicks": 0,
+        "open_rate": 0,
+        "click_rate": null,
+        "hard_bounces": 0,
+        "soft_bounces": 0,
+        "unsubscriptions": 0,
+        "complaints": 0
+      },
       {
         "id": 472,
         "name": "Mermaid API Beta (July 16th - November 3rd 2026)",
@@ -1534,7 +1550,7 @@
         "delivered": 0,
         "unique_opens": 0,
         "unique_clicks": 0,
-        "open_rate": 0,
+        "open_rate": null,
         "click_rate": null,
         "hard_bounces": 0,
         "soft_bounces": 0,
@@ -1959,5 +1975,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-16T08:22:18Z"
+  "last_updated": "2026-11-23T08:11:35Z"
 }
